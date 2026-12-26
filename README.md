@@ -28,6 +28,7 @@
 
 <p align="left">
   <a href="https://www.linkedin.com/in/reg-0xSameer/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="reg-0xSameer" height="30" width="40" /></a>
+  <a href="https://x.com/reg_0xSameer" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="reg_0xSameer" height="30" width="40" /></a>
 </p>
 
 
