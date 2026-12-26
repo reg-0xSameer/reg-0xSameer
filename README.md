@@ -3,7 +3,7 @@
 </h1>
 
 <p align="right">
-  <img src="https://komarev.com/ghpvc/?username=xtrimdev&label=Profile%20views&color=7e74d2&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=reg-0xsamee&label=Profile%20views&color=7e74d2&style=flat" />
 </p>
 
 ###
@@ -16,18 +16,18 @@
 
 ###
 
-<h4 align="left">🔭 I’m a student of Computer Science and Engineering<br>     <br>👨‍💻 All of my publically avalible projects are available at <a href="https://xtrimdev.github.io">https://xtrimdev.github.io</a><br>      <br>💬 Ask me about Web Development, Machine learning, Cyber Security<br>  <br>📫 How to reach me <a href="mailto:xtrim.dev@gmail.com">xtrim.dev@gmail.com</a></h5>
+<h4 align="left">🔭 I’m a student of Computer Science and Engineering<br>     <br>👨‍💻 All of my publically avalible projects are available at <a href="https://reg-0xsameer-portfolio.vercel.app/">https://reg-0xsameer-portfolio.vercel.app/</a><br>      <br>💬 Ask me about Web Development, Machine learning, Cyber Security<br>  <br>📫 How to reach me <a href="mailto:reg.0xSameer@gmail.com">reg.0xSameer@gmail.com</a></h5>
 
 ###
 
-<img src="https://github.com/xtrimDev/xtrimDev/blob/main/sp-stance.gif?raw=true" align="right" />
+<img src="https://github.com/reg-0xSameer/reg-0xSameer/blob/main/sp-stance.gif?raw=true" align="right" />
 
 <h3 align="left">Connect with me:</h3>
 
 ###
 
 <p align="left">
-  <a href="https://linkedin.com/in/xtrimdev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="xtrimdev" height="30" width="40" /></a>
+  <a href="https://www.linkedin.com/in/reg-0xSameer/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="reg-0xSameer" height="30" width="40" /></a>
 </p>
 
 
